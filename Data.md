@@ -7,6 +7,9 @@ Here we are going to give a quick summary of the data we've been working on. Mos
 * channel 3 was employed to measure the respiratory signal obtained from a thoracic piezoresistive band (0.05 Hz to 10 Hz)
 * channel 4 was devoted to acquire the SCG using a triaxial accelerometer ( 0.5 Hz to 100 Hz)
 * we are going to refer this dataset as dataset1
+* MIT Signal files (.dat) are binary files containing samples of digitized signals. These store the waveforms, but they cannot be interpreted properly without their corresponding header files. 
+* MIT Header files (.hea) are short text files that describe the contents of associated signal files. 
+* MIT Annotation files (.atr) are binary files containing annotations (labels that generally refer to specific samples in associated signal files). Annotation files should be read with their associated header files. If you see files in a directory called RECORDNAME.dat, or RECORDNAME.hea, any other file with the same name but different extension, for example RECORDNAME.atr, is an annotation file for that record.
 
 ## [Multichannel Seismocardiography: An Imaging Modality for Investigating Heart Vibrations](https://data.mendeley.com/datasets/scn464x7xd/2)
 * measurements were conducted on 13 male subjects with mean age 27±4 years
