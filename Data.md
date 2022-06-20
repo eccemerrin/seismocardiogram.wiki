@@ -15,6 +15,8 @@ Here we are going to give a quick summary of the data we've been working on. Mos
 * measurements were conducted on 13 male subjects with mean age 27±4 years
 * newly designed multichannel seismocardiogram equipment is used
 * the vibration waves were analyzed using the sagittal axis, a single cardiac cycle and focusing on four fiducial points.
+* Datafiles are matlab datafiles and are named sub1.mat upto sub13.mat, where each
+file holds 16 SCG variables and 1 ECG variable.
 * two of the fiducial points are negative and positive peaks associated with aorta valve opening, along with peaks associated with aorta valve closing.
 * we are going to refer this dataset as dataset2
 
