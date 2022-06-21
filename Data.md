@@ -13,15 +13,16 @@ Here we are going to give a quick summary of the data we've been working on. Mos
 
 ## [Multichannel Seismocardiography: An Imaging Modality for Investigating Heart Vibrations](https://data.mendeley.com/datasets/scn464x7xd/2)
 * measurements were conducted on 13 male subjects with mean age 27±4 years
+* each subject's data contains 1 ECG, 1 respiration and 16 SCG data
+* each subject's SCG data vary in length. So be careful when you perform operations on them.
 * newly designed multichannel seismocardiogram equipment is used
 * the vibration waves were analyzed using the sagittal axis, a single cardiac cycle and focusing on four fiducial points.
-* Datafiles are matlab datafiles and are named sub1.mat upto sub13.mat, where each
-file holds 16 SCG variables and 1 ECG variable.
 * two of the fiducial points are negative and positive peaks associated with aorta valve opening, along with peaks associated with aorta valve closing.
-* we are going to refer this dataset as dataset2
+* we are going to refer this dataset as multichannel 
 
 ## [An Open-access Database for the Evaluation of Cardio-mechanical Signals from Patients with Valvular Heart Diseases](https://zenodo.org/record/5279448#.Yqj4Ji_OlQI)
 * it includes (ECG), SCG, and GCG recordings collected from 100 patients with various conditions of valvular heart diseases, such as aortic and mitral stenosis.
+* it also holds a separate excel file which contains background information about patients.
 * a set of hand-corrected fiducial point annotations is provided by manually checking the results of the annotated algorithm.
-* we are going to refer this dataset as dataset3
+* we are going to refer this dataset as diseased
 
