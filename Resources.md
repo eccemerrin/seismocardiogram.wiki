@@ -14,3 +14,4 @@
 
 ## Mann-Whitney U Test:
 * https://www.youtube.com/watch?v=QX6EiTHyMVs
+* https://machinelearningmastery.com/nonparametric-statistical-significance-tests-in-python/
