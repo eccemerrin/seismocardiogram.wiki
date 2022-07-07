@@ -11,3 +11,6 @@
 * https://www.geopsy.org/wiki/index.php/Geopsy:_STA/LTA
 * https://gfzpublic.gfz-potsdam.de/rest/items/item_4097/component/file_4098/content
 * https://docs.obspy.org/tutorial/code_snippets/trigger_tutorial.html?highlight=lta%20sta
+
+## Mann-Whitney U Test:
+* https://www.youtube.com/watch?v=QX6EiTHyMVs
