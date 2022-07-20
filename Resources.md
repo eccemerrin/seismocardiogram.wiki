@@ -18,3 +18,4 @@
 
 ## t-SNE:
 * https://www.youtube.com/watch?v=43ySR7_Yb4E
+* https://distill.pub/2016/misread-tsne/
