@@ -26,3 +26,7 @@ Here we are going to give a quick summary of the data we've been working on. Mos
 * a set of hand-corrected fiducial point annotations is provided by manually checking the results of the annotated algorithm.
 * we are going to refer this dataset as diseased
 
+### Data description:
+In this dataset, we have 5 different valvular diseases. Under the Data/Raw_Recordings folder, you will see a numpy files named, **MS-t**, **MR-t**, **AS-t**, **AR-t**. These are the trimmed waveforms of patients with specified diseases. Each waveform is trimmed so that each array have the same number of points. Chosen number of points is equal to 2560 which is sampling_rate * duration in seconds.
+
+
