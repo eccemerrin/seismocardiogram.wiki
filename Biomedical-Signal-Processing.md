@@ -1,13 +1,34 @@
 # Biomedical Signal Processing:
 ## 1. Introduction:
-The signals are equated through data acquisition procedure which capture a signal and encode in a form suitable. Data acquisition consists of three stages: 
+The signals are gathered through data acquisition procedure which capture a signal and encode in a suitable form. Data acquisition consists of three stages: 
 * transduction, 
 * analog conditioning, 
 * and analog-to-digital conversion.
 
 Transduction is the conversion from one form of energy to another.Transducers are specific to each type of signal.
-The analog signal conditioning, usually consists of amplifying and filtering the analog signal measured with a transducer. And finally, an analog-to-digital conversion is made with a device that transforms a continuous-time signal into a digital signal that can be represented in a computer. This process done in two stages; The first one is sampling which is conversion of analog signal into one that is only defined for **discrete times**, the amplitude of each point can take arbitrary value. The second stage is quantization which is conversion of continuous-amplitude signal into a digital signal that can only take a **finite set of values**.
+The analog signal conditioning, usually consists of amplifying and filtering the analog signal measured with a transducer. And finally, an analog-to-digital conversion is made with a device that transforms a continuous-time signal into a digital signal that can be represented in a computer. This process done in two stages;
+* The first one is sampling which is conversion of analog signal into one that is only defined for **discrete times**, the amplitude of each point can take arbitrary value. 
+* The second stage is quantization which is conversion of continuous-amplitude signal into a digital signal that can only take a **finite set of values**.
 
-If the arbitrary points in the signal are close to each other, this signal is considered as Continuous Times Series. The most popular example of continuous time series are sine waves. Also, they are important since according to Fourier Theorem, most of the signals can be represented by infinite sum of sine waves. Discrete time series, on the other hand, are defined over a set of integers, meaning they are indexed sequences. They are obtained by sampling a continuous-time signal at regular intervals
+If the arbitrary points in the signal are close to each other, this signal is considered as Continuous Times Series. The most popular example of continuous time series are sine waves. They are also important since according to Fourier Theorem, most of the signals can be represented by infinite sum of sine waves. This means that we can use series of sine waves to represent our original signal.  Discrete time series, on the other hand, are defined over a set of integers, meaning they are indexed sequences. They are obtained by sampling a continuous-time signal at regular intervals.
+
+### 1.1 Signal types:
+#### 1.1.1 Random Signal:
+For a signal to be a random, it shouldn't be predicted beforehand and there are tests for checking whether a signal is random. For example, in one of the test, If the number of turning points is larger than the
+$2 \times \frac{N-2}{3} $, then the signal is random.
+#### 1.1.2 Stationary Signal:
+Signal does not change in time. Meaning, the statistic of signal is nor changing over time. Since there is no variation, there is no useful information. If all the moments are time invariance then this signal is strict sense stationary. If only the first and second order moments (mean and variance) are time invariant, then this signal is weak sense stationary. If the signal does not change over a small period of time, then this signal is Quasi-stationary signal.
+
 ### 1.1 Aliasing:
+
+
+After single acquisition, we perform signal processing. This procedure generally include two substages, artifact removal and segment and event detection.
+
+
+## 2. Methods:
+In many signal processing experiments, unless the mean has some important property, we remove mean from signal before applying any function.
+### 2.1 Autocorrelation:
+### 2.2 CrossCorrelation:
+### 2.3 Covariance:
+
 
