@@ -19,10 +19,25 @@ $2 \times \frac{N-2}{3} $, then the signal is random.
 #### 1.1.2 Stationary Signal:
 Signal does not change in time. Meaning, the statistic of signal is nor changing over time. Since there is no variation, there is no useful information. If all the moments are time invariance then this signal is strict sense stationary. If only the first and second order moments (mean and variance) are time invariant, then this signal is weak sense stationary. If the signal does not change over a small period of time, then this signal is Quasi-stationary signal.
 
-### 1.1 Aliasing:
+### 1.2. Noise:
+
+### 1.2 Aliasing:
 
 
 After single acquisition, we perform signal processing. This procedure generally include two substages, artifact removal and segment and event detection.
+
+## 2 Signal Processing:
+### 2.1 Artifact Removal:
+##### 2.1.1. Case Study: Noise in ECG
+##### Possible causes of noise in ECG:
+* Motion artifacts
+* High Frequency EM sources
+* Power line operating around 50 - 60 hz 
+
+We need to remove those before processing the signal. We can remove them from the signal in many ways. First lets start with "Time Domain Filtering"
+#### 2.1.2. Time Domain Filtering:
+
+
 
 
 ## 2. Methods:
@@ -30,5 +45,7 @@ In many signal processing experiments, unless the mean has some important proper
 ### 2.1 Autocorrelation:
 ### 2.2 CrossCorrelation:
 ### 2.3 Covariance:
+
+
 
 
