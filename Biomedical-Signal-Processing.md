@@ -35,8 +35,21 @@ After single acquisition, we perform signal processing. This procedure generally
 * Power line operating around 50 - 60 hz 
 
 We need to remove those before processing the signal. We can remove them from the signal in many ways. First lets start with "Time Domain Filtering"
-#### 2.1.2. Time Domain Filtering:
+#### 2.1.2 Time Domain Filtering:
+##### 2.1.2.1 Moving Average Filters:
+* It can work with single signal.
+* Much more suitable for real time filtering.
+* This is Finite Impulse Response filter. Meaning there is no recursion or feedback.Thus, inherently stable.
+* Output depends on present and past a few samples.
 
+#### 2.1.3 Frequency Domain Filtering:
+* Used when there is a periodic artifact.
+* Notch Filter:
+** It will have a zero at some particular frequency.
+** The angle of zeros can be found using this formula $\omega_{0} =\pm2\pi\frac{f_0}{f_s}$ , where $f_0$ is the frequency we want to eliminate and $f_s$ is the sampling frequency.
+** The location of zeros can be found using this formula z1, z2 $= cos(\omega_0) \pm i sin(\omega_0)$ 
+* Comb Filter:
+** It is used if we have multiple harmonics. It has zeros in multiple locations.
 
 
 
