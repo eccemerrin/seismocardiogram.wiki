@@ -45,11 +45,20 @@ We need to remove those before processing the signal. We can remove them from th
 #### 2.1.3 Frequency Domain Filtering:
 * Used when there is a periodic artifact.
 * Notch Filter:
-** It will have a zero at some particular frequency.
-** The angle of zeros can be found using this formula $\omega_{0} =\pm2\pi\frac{f_0}{f_s}$ , where $f_0$ is the frequency we want to eliminate and $f_s$ is the sampling frequency.
-** The location of zeros can be found using this formula z1, z2 $= cos(\omega_0) \pm i sin(\omega_0)$ 
+> * It will have a zero at some particular frequency like to avoid the signal resulted in due to power line.
+> * The angle of zeros can be found using this formula $\omega_{0} =\pm2\pi\frac{f_0}{f_s}$ , where $f_0$ is the frequency we want to eliminate and $f_s$ is the sampling frequency.
+> * The location of zeros can be found using this formula z1, z2 $= cos(\omega_0) \pm i sin(\omega_0)$ 
 * Comb Filter:
-** It is used if we have multiple harmonics. It has zeros in multiple locations.
+> * It is used if we have multiple harmonics. It has zeros in multiple locations.
+
+#### 2.1.4 Optimal Characteristics of Filters:
+When there is an overlap between the signal and the noise, we use optimal filters. 
+
+Wiener filter is one of the optimal filters. In wiener filtering we try to minimize the error between the desired signal and constructed signal ? . Our objective function is mean squared error. It is a function of weights. Here the objective function is quadratic, meaning it has a global minimum. We can find that global minima by $\frac{d}{dw}J = 0 $ Then, solving this we arrive to the Wiener-Hopf Equation. As a result the optimal weight is;
+* $w_o = \phi^{-1} \theta $
+Then the minimum objective function becomes;
+* $J_{min} = \sigma_d^2 - \theta^{T} \phi^{-1} \theta$
+
 
 
 
